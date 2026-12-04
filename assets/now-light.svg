@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Now building: Tetromino Stack — Falling blocks on graph paper — with cards to sabotage your rival. Real-time 1v1, 2v2 &amp; free-for-all in the browser. A Worker checks every move.">
+<title>Now building: Tetromino Stack — Falling blocks on graph paper — with cards to sabotage your rival. Real-time 1v1, 2v2 &amp; free-for-all in the browser. A Worker checks every move.</title>
+<style>
+  .m { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .s { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+  .pulse { animation: pulse 2s ease-in-out infinite; }
+  .fall { animation: fall 3.2s infinite; }
+  .clr { animation: clr 3.2s steps(1, end) infinite; }
+  .bob { animation: bob 3s ease-in-out infinite; }
+  .pill { animation: fade .4s ease-out both; }
+  @keyframes pulse { 50% { opacity: .25; } }
+  @keyframes fall {
+    0% { transform: translateY(0); animation-timing-function: steps(8, end); opacity: 1; }
+    60% { transform: translateY(104px); opacity: 1; animation-timing-function: steps(1, end); }
+    63% { transform: translateY(104px); opacity: .2; animation-timing-function: steps(1, end); }
+    66% { transform: translateY(104px); opacity: 1; animation-timing-function: steps(1, end); }
+    69%, 100% { transform: translateY(104px); opacity: 0; }
+  }
+  @keyframes clr { 0% { opacity: 1; } 60% { opacity: 1; } 63% { opacity: .2; } 66% { opacity: 1; } 69%, 100% { opacity: 0; } }
+  @keyframes bob { 50% { transform: translateY(-5px); } }
+  @keyframes fade { from { opacity: 0; } }
+</style>
+<rect x="0.5" y="0.5" width="899" height="239" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  
+  <text x="32" y="36" class="m" font-size="13" fill="#656d76"><tspan fill="#1a7f37">$</tspan> cat now.md</text>
+  <circle class="pulse" cx="744.8" cy="32" r="4" fill="#1a7f37"/>
+  <text x="868" y="36" text-anchor="end" class="m" font-size="11" letter-spacing="1.2" fill="#656d76">IN DEVELOPMENT</text>
+  <line x1="0" y1="60.5" x2="900" y2="60.5" stroke="#d0d7de"/>
+  <text x="32" y="92" class="m" font-size="11" letter-spacing="1.5" fill="#1a7f37">NOW BUILDING</text>
+  <text x="32" y="128" class="s" font-size="30" font-weight="700" fill="#1f2328" letter-spacing="-0.5">Tetromino Stack</text>
+  <text x="32" y="153" class="s" font-size="16" fill="#1f2328">Falling blocks on graph paper — with cards to sabotage your rival.</text>
+  <text x="32" y="175" class="m" font-size="12" fill="#656d76">Real-time 1v1, 2v2 &amp; free-for-all in the browser. A Worker checks every move.</text>
+  <g class="pill" style="animation-delay:300ms">
+    <rect x="32.5" y="190.5" width="78" height="27" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+    <circle cx="46" cy="204" r="4.5" fill="#ff3e00" stroke="#d0d7de" stroke-width=".5"/>
+    <text x="56" y="208.5" class="m" font-size="12" fill="#1f2328">Svelte</text></g><g class="pill" style="animation-delay:360ms">
+    <rect x="119.5" y="190.5" width="93" height="27" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+    <circle cx="133" cy="204" r="4.5" fill="#1f2328" stroke="#d0d7de" stroke-width=".5"/>
+    <text x="143" y="208.5" class="m" font-size="12" fill="#1f2328">Three.js</text></g><g class="pill" style="animation-delay:420ms">
+    <rect x="221.5" y="190.5" width="107" height="27" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+    <circle cx="235" cy="204" r="4.5" fill="#3178c6" stroke="#d0d7de" stroke-width=".5"/>
+    <text x="245" y="208.5" class="m" font-size="12" fill="#1f2328">TypeScript</text></g><g class="pill" style="animation-delay:480ms">
+    <rect x="337.5" y="190.5" width="165" height="27" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+    <circle cx="351" cy="204" r="4.5" fill="#f38020" stroke="#d0d7de" stroke-width=".5"/>
+    <text x="361" y="208.5" class="m" font-size="12" fill="#1f2328">Cloudflare Workers</text></g>
+  
+  <rect x="725.5" y="69.5" width="117" height="156" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g stroke="#d0d7de" stroke-width="1" opacity=".6"><line x1="745" y1="76" x2="745" y2="219"/><line x1="758" y1="76" x2="758" y2="219"/><line x1="771" y1="76" x2="771" y2="219"/><line x1="784" y1="76" x2="784" y2="219"/><line x1="797" y1="76" x2="797" y2="219"/><line x1="810" y1="76" x2="810" y2="219"/><line x1="823" y1="76" x2="823" y2="219"/><line x1="732" y1="89" x2="836" y2="89"/><line x1="732" y1="102" x2="836" y2="102"/><line x1="732" y1="115" x2="836" y2="115"/><line x1="732" y1="128" x2="836" y2="128"/><line x1="732" y1="141" x2="836" y2="141"/><line x1="732" y1="154" x2="836" y2="154"/><line x1="732" y1="167" x2="836" y2="167"/><line x1="732" y1="180" x2="836" y2="180"/><line x1="732" y1="193" x2="836" y2="193"/><line x1="732" y1="206" x2="836" y2="206"/></g>
+  <rect class="clr" x="733" y="181" width="11" height="11" rx="2" fill="#bc4c00"/><rect class="clr" x="746" y="181" width="11" height="11" rx="2" fill="#0969da"/><rect class="clr" x="759" y="181" width="11" height="11" rx="2" fill="#8250df"/><rect class="clr" x="811" y="181" width="11" height="11" rx="2" fill="#bc4c00"/><rect class="clr" x="824" y="181" width="11" height="11" rx="2" fill="#0969da"/><rect class="clr" x="733" y="194" width="11" height="11" rx="2" fill="#0969da"/><rect class="clr" x="746" y="194" width="11" height="11" rx="2" fill="#8250df"/><rect class="clr" x="759" y="194" width="11" height="11" rx="2" fill="#bc4c00"/><rect class="clr" x="772" y="194" width="11" height="11" rx="2" fill="#0969da"/><rect class="clr" x="798" y="194" width="11" height="11" rx="2" fill="#bc4c00"/><rect class="clr" x="811" y="194" width="11" height="11" rx="2" fill="#0969da"/><rect class="clr" x="824" y="194" width="11" height="11" rx="2" fill="#bc4c00"/><rect x="733" y="207" width="11" height="11" rx="2" fill="#8250df"/><rect x="746" y="207" width="11" height="11" rx="2" fill="#bc4c00"/><rect x="759" y="207" width="11" height="11" rx="2" fill="#0969da"/><rect x="772" y="207" width="11" height="11" rx="2" fill="#8250df"/><rect x="785" y="207" width="11" height="11" rx="2" fill="#bc4c00"/><rect x="811" y="207" width="11" height="11" rx="2" fill="#bc4c00"/><rect x="824" y="207" width="11" height="11" rx="2" fill="#0969da"/>
+  <g class="fall"><rect x="772" y="77" width="11" height="11" rx="2" fill="#1a7f37"/><rect x="785" y="77" width="11" height="11" rx="2" fill="#1a7f37"/><rect x="798" y="77" width="11" height="11" rx="2" fill="#1a7f37"/><rect x="785" y="90" width="11" height="11" rx="2" fill="#1a7f37"/></g>
+  <g transform="rotate(-10 697 131)"><g class="bob">
+    <rect x="676.5" y="102.5" width="41" height="57" rx="6" fill="#f6f8fa" stroke="#bc4c00" stroke-width="1.5"/>
+    <circle cx="686" cy="112" r="6" fill="#1a7f37"/>
+    <text x="686" y="115.5" text-anchor="middle" class="m" font-size="9" font-weight="700" fill="#ffffff">3</text>
+    <path  d="M700 122h3v3h-3zM697 125h3v3h-3zM691 128h3v3h-3zM694 128h3v3h-3zM697 128h3v3h-3zM700 128h3v3h-3zM688 131h3v3h-3zM691 131h3v3h-3zM694 131h3v3h-3zM697 131h3v3h-3zM700 131h3v3h-3zM703 131h3v3h-3zM688 134h3v3h-3zM691 134h3v3h-3zM694 134h3v3h-3zM697 134h3v3h-3zM700 134h3v3h-3zM703 134h3v3h-3zM691 137h3v3h-3zM694 137h3v3h-3zM697 137h3v3h-3zM700 137h3v3h-3z" fill="#1f2328"/>
+    <text x="697" y="153" text-anchor="middle" class="m" font-size="8" letter-spacing="1" fill="#656d76">BOMB</text></g></g>
+</svg>
